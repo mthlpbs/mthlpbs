@@ -3,10 +3,11 @@
   <defs><clipPath id="bar"><rect width="600" height="12" rx="6"/></clipPath></defs>
   <rect width="600" height="12" rx="6" fill="#212b36"/>
   <g clip-path="url(#bar)">
-    <rect x="0" width="349.92" height="12" fill="#99a8bb"/>
-    <rect x="349.92" width="131.94" height="12" fill="#e69670"/>
-    <rect x="481.86" width="101.28" height="12" fill="#70b6e5"/>
-    <rect x="583.14" width="9.24" height="12" fill="#50d4b7"/>
-    <rect x="592.38" width="7.62" height="12" fill="#79aaff"/>
+    <rect x="0" width="253.08" height="12" fill="#50d4b7"/>
+    <rect x="253.08" width="114.54" height="12" fill="#b8a2f3"/>
+    <rect x="367.62" width="81.12" height="12" fill="#99a8bb"/>
+    <rect x="448.74" width="46.2" height="12" fill="#50d4b7"/>
+    <rect x="494.94" width="31.2" height="12" fill="#63c3e5"/>
+    <rect x="526.14" width="73.86" height="12" fill="#526071"/>
   </g>
 </svg>
