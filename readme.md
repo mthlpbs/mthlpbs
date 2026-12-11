@@ -10,6 +10,10 @@ My latest projects, from desktop experiments to browser improvements.
 
 <ul>
   <li>
+    <p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
+    A reader for PDFs and eBooks, built into your browser. Open, read, and edit PDFs, or pick up your ebooks without leaving the tab.</p>
+  </li>
+  <li>
     <p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
     Explore the code and project details.</p>
   </li>
@@ -21,10 +25,6 @@ My latest projects, from desktop experiments to browser improvements.
     <p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
     Enhance sinflix site with different tweaks</p>
   </li>
-  <li>
-    <p><a href="https://github.com/mthlpbs/dotfiles"><strong>dotfiles</strong></a><br>
-    configuration files</p>
-  </li>
 </ul>
 
 [Browse all repositories](https://github.com/mthlpbs?tab=repositories)
@@ -33,16 +33,16 @@ My latest projects, from desktop experiments to browser improvements.
 <summary>Recent repository activity</summary>
 
 <ul>
+  <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
+  Updated today</p></li>
   <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
-  Updated 4 days ago</p></li>
+  Updated 5 days ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
   Updated 3 weeks ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
   Updated 3 weeks ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/ALT-Code-Gboard-Dictionary"><strong>ALT-Code-Gboard-Dictionary</strong></a><br>
   Updated 11 months ago</p></li>
-  <li><p><a href="https://github.com/mthlpbs/Keep"><strong>Keep</strong></a><br>
-  Updated 1 year ago</p></li>
 </ul>
 
 </details>
