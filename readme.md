@@ -34,13 +34,13 @@ My latest projects, from desktop experiments to browser improvements.
 
 <ul>
   <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
-  Updated 2 days ago</p></li>
+  Updated 3 days ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
   Updated 1 week ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
-  Updated 4 weeks ago</p></li>
+  Updated 1 month ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
-  Updated 4 weeks ago</p></li>
+  Updated 1 month ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/ALT-Code-Gboard-Dictionary"><strong>ALT-Code-Gboard-Dictionary</strong></a><br>
   Updated 11 months ago</p></li>
 </ul>
@@ -49,7 +49,7 @@ My latest projects, from desktop experiments to browser improvements.
 
 ## Coding this week
 
-**17 hrs 40 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
+**16 hrs 23 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/weekly-dark.svg">
