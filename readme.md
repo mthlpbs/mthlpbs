@@ -11,19 +11,19 @@ My latest projects, from desktop experiments to browser improvements.
 <ul>
   <li>
     <p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
-    A reader for PDFs and eBooks, built into your browser. Open, read, and edit PDFs, or pick up your ebooks without leaving the tab.</p>
+    A PDF editor, ebook and comic reader, and Markdown workspace for Chromium browsers.</p>
   </li>
   <li>
     <p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
     Explore the code and project details.</p>
   </li>
   <li>
-    <p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
-    Hello, island. Meet Lumo, a living island for your Windows desktop.</p>
-  </li>
-  <li>
     <p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
     Enhance sinflix site with different tweaks</p>
+  </li>
+  <li>
+    <p><a href="https://github.com/mthlpbs/dotfiles"><strong>dotfiles</strong></a><br>
+    configuration files</p>
   </li>
 </ul>
 
@@ -34,22 +34,22 @@ My latest projects, from desktop experiments to browser improvements.
 
 <ul>
   <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
-  Updated 3 days ago</p></li>
+  Updated 1 day ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
   Updated 1 week ago</p></li>
-  <li><p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
-  Updated 1 month ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
   Updated 1 month ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/ALT-Code-Gboard-Dictionary"><strong>ALT-Code-Gboard-Dictionary</strong></a><br>
   Updated 11 months ago</p></li>
+  <li><p><a href="https://github.com/mthlpbs/dotfiles"><strong>dotfiles</strong></a><br>
+  Updated 1 year ago</p></li>
 </ul>
 
 </details>
 
 ## Coding this week
 
-**16 hrs 23 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
+**11 hrs 0 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/weekly-dark.svg">
@@ -57,11 +57,11 @@ My latest projects, from desktop experiments to browser improvements.
 </picture>
 
 <p>
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-0-dark.svg"><img src="assets/coding-bars/legend-0-light.svg" width="10" height="10" alt=""></picture>&nbsp;JavaScript</sub> &nbsp;
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-1-dark.svg"><img src="assets/coding-bars/legend-1-light.svg" width="10" height="10" alt=""></picture>&nbsp;unknown</sub> &nbsp;
+  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-0-dark.svg"><img src="assets/coding-bars/legend-0-light.svg" width="10" height="10" alt=""></picture>&nbsp;unknown</sub> &nbsp;
+  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-1-dark.svg"><img src="assets/coding-bars/legend-1-light.svg" width="10" height="10" alt=""></picture>&nbsp;JavaScript</sub> &nbsp;
   <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-2-dark.svg"><img src="assets/coding-bars/legend-2-light.svg" width="10" height="10" alt=""></picture>&nbsp;CSS</sub> &nbsp;
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-3-dark.svg"><img src="assets/coding-bars/legend-3-light.svg" width="10" height="10" alt=""></picture>&nbsp;HTML</sub> &nbsp;
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-4-dark.svg"><img src="assets/coding-bars/legend-4-light.svg" width="10" height="10" alt=""></picture>&nbsp;Markdown</sub> &nbsp;
+  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-3-dark.svg"><img src="assets/coding-bars/legend-3-light.svg" width="10" height="10" alt=""></picture>&nbsp;Markdown</sub> &nbsp;
+  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-4-dark.svg"><img src="assets/coding-bars/legend-4-light.svg" width="10" height="10" alt=""></picture>&nbsp;HTML</sub> &nbsp;
   <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-5-dark.svg"><img src="assets/coding-bars/legend-5-light.svg" width="10" height="10" alt=""></picture>&nbsp;Other languages</sub> &nbsp;
 </p>
 
