@@ -41,15 +41,13 @@ My latest projects, from desktop experiments to browser improvements.
   Updated 1 month ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/ALT-Code-Gboard-Dictionary"><strong>ALT-Code-Gboard-Dictionary</strong></a><br>
   Updated 11 months ago</p></li>
-  <li><p><a href="https://github.com/mthlpbs/dotfiles"><strong>dotfiles</strong></a><br>
-  Updated 1 year ago</p></li>
 </ul>
 
 </details>
 
 ## Coding this week
 
-**3 hrs 27 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
+**3 hrs 25 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/weekly-dark.svg">
