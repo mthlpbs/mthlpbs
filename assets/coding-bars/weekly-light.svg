@@ -3,9 +3,6 @@
   <defs><clipPath id="bar"><rect width="600" height="12" rx="6"/></clipPath></defs>
   <rect width="600" height="12" rx="6" fill="#eaeef2"/>
   <g clip-path="url(#bar)">
-    <rect x="0" width="510.78" height="12" fill="#087f70"/>
-    <rect x="510.78" width="45.96" height="12" fill="#7664bd"/>
-    <rect x="556.74" width="30.12" height="12" fill="#c86e46"/>
-    <rect x="586.86" width="13.14" height="12" fill="#2089bd"/>
+    <rect x="0" width="600" height="12" fill="#087f70"/>
   </g>
 </svg>

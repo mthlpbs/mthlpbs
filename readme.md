@@ -34,7 +34,7 @@ My latest projects, from desktop experiments to browser improvements.
 
 <ul>
   <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
-  Updated 1 week ago</p></li>
+  Updated today</p></li>
   <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
   Updated 2 weeks ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
@@ -47,7 +47,7 @@ My latest projects, from desktop experiments to browser improvements.
 
 ## Coding this week
 
-**1 hrs 30 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
+**1 hrs 10 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/weekly-dark.svg">
@@ -56,9 +56,6 @@ My latest projects, from desktop experiments to browser improvements.
 
 <p>
   <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-0-dark.svg"><img src="assets/coding-bars/legend-0-light.svg" width="10" height="10" alt=""></picture>&nbsp;JavaScript</sub> &nbsp;
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-1-dark.svg"><img src="assets/coding-bars/legend-1-light.svg" width="10" height="10" alt=""></picture>&nbsp;JSON</sub> &nbsp;
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-2-dark.svg"><img src="assets/coding-bars/legend-2-light.svg" width="10" height="10" alt=""></picture>&nbsp;Rust</sub> &nbsp;
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-3-dark.svg"><img src="assets/coding-bars/legend-3-light.svg" width="10" height="10" alt=""></picture>&nbsp;Markdown</sub> &nbsp;
 </p>
 
 
