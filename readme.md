@@ -14,16 +14,16 @@ My latest projects, from desktop experiments to browser improvements.
     A PDF editor, ebook and comic reader, and Markdown workspace for Chromium browsers.</p>
   </li>
   <li>
+    <p><a href="https://github.com/mthlpbs/Orbit-Download-Manager"><strong>Orbit-Download-Manager</strong></a><br>
+    A Download Manager</p>
+  </li>
+  <li>
     <p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
     Explore the code and project details.</p>
   </li>
   <li>
     <p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
     Hello, island. Meet Lumo, a living island for your Windows desktop.</p>
-  </li>
-  <li>
-    <p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
-    Enhance sinflix site with different tweaks</p>
   </li>
 </ul>
 
@@ -33,16 +33,16 @@ My latest projects, from desktop experiments to browser improvements.
 <summary>Recent repository activity</summary>
 
 <ul>
+  <li><p><a href="https://github.com/mthlpbs/Orbit-Download-Manager"><strong>Orbit-Download-Manager</strong></a><br>
+  Updated today</p></li>
   <li><p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
+  Updated today</p></li>
+  <li><p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
   Updated today</p></li>
   <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
   Updated 1 day ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
   Updated 2 weeks ago</p></li>
-  <li><p><a href="https://github.com/mthlpbs/scoop-bucket"><strong>scoop-bucket</strong></a><br>
-  Updated 1 month ago</p></li>
-  <li><p><a href="https://github.com/mthlpbs/ALT-Code-Gboard-Dictionary"><strong>ALT-Code-Gboard-Dictionary</strong></a><br>
-  Updated 11 months ago</p></li>
 </ul>
 
 </details>
