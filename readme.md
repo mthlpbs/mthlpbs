@@ -18,12 +18,12 @@ My latest projects, from desktop experiments to browser improvements.
     Explore the code and project details.</p>
   </li>
   <li>
-    <p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
-    Enhance sinflix site with different tweaks</p>
+    <p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
+    Hello, island. Meet Lumo, a living island for your Windows desktop.</p>
   </li>
   <li>
-    <p><a href="https://github.com/mthlpbs/dotfiles"><strong>dotfiles</strong></a><br>
-    configuration files</p>
+    <p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
+    Enhance sinflix site with different tweaks</p>
   </li>
 </ul>
 
@@ -33,6 +33,8 @@ My latest projects, from desktop experiments to browser improvements.
 <summary>Recent repository activity</summary>
 
 <ul>
+  <li><p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
+  Updated today</p></li>
   <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
   Updated 1 day ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
