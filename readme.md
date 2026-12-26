@@ -49,17 +49,7 @@ My latest projects, from desktop experiments to browser improvements.
 
 ## Coding this week
 
-**0 hrs 13 mins** logged over the last 7 days on [Hackatime](https://hackatime.hackclub.com/).
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/weekly-dark.svg">
-  <img src="assets/coding-bars/weekly-light.svg" width="600" alt="Weekly coding time by language. Color key below.">
-</picture>
-
-<p>
-  <sub><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-bars/legend-0-dark.svg"><img src="assets/coding-bars/legend-0-light.svg" width="10" height="10" alt=""></picture>&nbsp;JavaScript</sub> &nbsp;
-</p>
-
+No coding time was reported for the last 7 days. New activity will appear here after the next update.
 
 
 <details>
