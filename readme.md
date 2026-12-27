@@ -33,6 +33,8 @@ My latest projects, from desktop experiments to browser improvements.
 <summary>Recent repository activity</summary>
 
 <ul>
+  <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
+  Updated today</p></li>
   <li><p><a href="https://github.com/mthlpbs/Orbit-Download-Manager"><strong>Orbit-Download-Manager</strong></a><br>
   Updated 4 days ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/Lumo"><strong>Lumo</strong></a><br>
@@ -41,8 +43,6 @@ My latest projects, from desktop experiments to browser improvements.
   Updated 4 days ago</p></li>
   <li><p><a href="https://github.com/mthlpbs/Kodabra-Reader"><strong>Kodabra-Reader</strong></a><br>
   Updated 5 days ago</p></li>
-  <li><p><a href="https://github.com/mthlpbs/sinflix-modifier"><strong>sinflix-modifier</strong></a><br>
-  Updated 3 weeks ago</p></li>
 </ul>
 
 </details>
